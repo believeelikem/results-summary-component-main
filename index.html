@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+   <link rel="preload" href="./fonts/" as="font" type="font/woff2" crossorigin />
+
+   <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+</head>
+<body>
+  <div class="result-card">
+
+    <div class="result-section">
+      <p class="result-section__p">
+        Your result
+      </p>
+
+      <div class="result-section__score-container">
+        <h1 class="result-section__actual-score">
+          76
+        </h1>
+        <p class="result-section__out-of-cent">
+          of 100
+        </p>
+      </div>
+
+      <h3 class="result-section__remark">
+        Great
+      </h3>
+
+      <p class="result-section__remark-description">
+        You scored higher than 65% of the people who have taken these tests.
+    </p>
+    </div>
+
+    <div class="summary-section">
+
+      <h4 class="summary-section__heading">
+        Summary
+      </h4>
+
+      <div class="summary-section__category-container">
+
+        <div class="summary-category summary-category--reaction">
+            <div class="summary-category__logo-name">
+
+              <img src="./assets/images/icon-reaction.svg" alt="" class="summary-category__logo">
+
+              <p class="summary-category__title">
+                Reaction
+              </p>           
+
+            </div>
+
+
+            <div class="summary-category__score">
+
+              <span
+              class="summary-category__score-numerator"
+              >80</span> / 100
+            </div>
+        </div>
+
+        <div class="summary-category summary-category--memory">
+
+          <div class="summary-category__logo-name">
+
+            <img src="./assets/images/icon-memory.svg" alt="" class="summary-category__logo">
+
+            <p class="summary-category__title">
+              Memory
+            </p>
+
+          </div>
+
+
+            <div class="summary-category__score">
+               <span
+              class="summary-category__score-numerator"
+              >92</span> / 100
+            </div>
+        </div>
+
+        <div class="summary-category
+        summary-category--verbal">
+
+          <div class="summary-category__logo-name">
+
+            <img src="./assets/images/icon-verbal.svg" alt="" class="summary-category__logo">
+
+            <p class="summary-category__title">
+              Verbal
+            </p>
+
+          </div>
+
+
+          <div class="summary-category__score">
+             <span
+              class="summary-category__score-numerator"
+              >61</span> / 100
+          </div>
+
+        </div>
+
+        <div class="summary-category
+        summary-category--visual">
+
+          <div class="summary-category__logo-name">
+
+            <img src="./assets/images/icon-visual.svg" alt="" class="summary-category__logo">
+
+            <p class="summary-category__title">
+              Visual
+            </p>
+
+          </div>
+
+          <div class="summary-category__score">
+             <span
+              class="summary-category__score-numerator"
+              >72</span> / 100
+          </div>
+        </div>
+
+        <button class="summary-category__continue-btn">
+            Continue
+        </button>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>
